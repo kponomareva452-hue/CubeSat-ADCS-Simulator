@@ -1,0 +1,12 @@
+{
+  "duration_s": 198.85000000000002,
+  "stabilization_s": 51.9,
+  "slew_start_s": 53.85,
+  "final_error_deg": 0.00023001053746559598,
+  "final_rate_deg_s": 6.76030398927525e-05,
+  "max_pre_normalization_drift": 1.5617729332007002e-10,
+  "max_unit_norm_error": 2.220446049250313e-16,
+  "max_momentum_error_nms": 2.00961354970792e-09,
+  "peak_wheel_momentum_nms": 0.03863701572027058,
+  "mission_complete": true
+}
